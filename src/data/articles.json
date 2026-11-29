@@ -196,5 +196,16 @@
     "readTime": "7 دقائق",
     "date": "2026-11-28",
     "hasEn": true
+  },
+  {
+    "slug": "wifi-connected-no-internet-fix",
+    "title": "حل مشكلة الواي فاي متصل ولا يوجد إنترنت: دليل عملي شامل",
+    "titleEn": "Wi-Fi Connected but No Internet? A Practical Troubleshooting Guide",
+    "summary": "تعرّف على أسباب ظهور الواي فاي متصلًا دون إنترنت، وجرّب خطوات عملية لفحص الراوتر والجهاز وإعدادات الشبكة على الهاتف والكمبيوتر.",
+    "summaryEn": "Find out why Wi-Fi connects without internet access, then follow practical steps to check your router, device, and network settings on phones and computers.",
+    "category": "internet",
+    "readTime": "7 دقائق",
+    "date": "2026-11-29",
+    "hasEn": true
   }
 ]
