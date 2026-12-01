@@ -57,6 +57,66 @@
       "category": "software"
     },
     {
+      "slug": "windows-microphone-not-working",
+      "keyword": "حل مشكلة الميكروفون لا يعمل في ويندوز",
+      "category": "windows"
+    },
+    {
+      "slug": "iphone-bluetooth-not-connecting",
+      "keyword": "حل مشكلة بلوتوث الآيفون لا يتصل",
+      "category": "iphone"
+    },
+    {
+      "slug": "android-no-sound-fix",
+      "keyword": "حل مشكلة اختفاء الصوت في هاتف أندرويد",
+      "category": "android"
+    },
+    {
+      "slug": "android-notifications-not-showing",
+      "keyword": "حل مشكلة الإشعارات لا تظهر في أندرويد",
+      "category": "android"
+    },
+    {
+      "slug": "iphone-battery-draining-fix",
+      "keyword": "حل مشكلة نفاد بطارية الآيفون بسرعة",
+      "category": "iphone"
+    },
+    {
+      "slug": "windows-wifi-option-missing",
+      "keyword": "حل مشكلة اختفاء الواي فاي من ويندوز",
+      "category": "windows"
+    },
+    {
+      "slug": "laptop-keyboard-not-working",
+      "keyword": "حل مشكلة لوحة مفاتيح اللابتوب لا تعمل",
+      "category": "hardware"
+    },
+    {
+      "slug": "printer-offline-fix",
+      "keyword": "حل مشكلة الطابعة غير متصلة في ويندوز",
+      "category": "hardware"
+    },
+    {
+      "slug": "android-apps-keep-crashing",
+      "keyword": "حل مشكلة توقف التطبيقات المفاجئ في أندرويد",
+      "category": "android"
+    },
+    {
+      "slug": "compress-pdf-file-size",
+      "keyword": "طريقة تصغير حجم ملف PDF",
+      "category": "tutorials"
+    },
+    {
+      "slug": "compress-photos-without-quality-loss",
+      "keyword": "طريقة ضغط الصور وتصغير حجمها مع الحفاظ على وضوحها",
+      "category": "tutorials"
+    },
+    {
+      "slug": "resize-photo-for-official-documents",
+      "keyword": "طريقة تغيير مقاس الصورة للمعاملات الرسمية من الهاتف",
+      "category": "tutorials"
+    },
+    {
       "slug": "phone-overheating-fix",
       "keyword": "لماذا يسخن الهاتف وكيف تحل المشكلة",
       "category": "android"
