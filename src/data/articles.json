@@ -229,5 +229,16 @@
     "readTime": "7 دقائق",
     "date": "2026-11-30",
     "hasEn": true
+  },
+  {
+    "slug": "phone-overheating-fix",
+    "title": "لماذا يسخن الهاتف؟ أسباب شائعة وحلول عملية وآمنة",
+    "titleEn": "Why Is Your Phone Getting Hot? Common Causes and Safe, Practical Fixes",
+    "summary": "تعرف على أسباب سخونة الهاتف، وكيف تميّز بين الدفء الطبيعي وارتفاع الحرارة، ثم اتبع خطوات عملية لتبريد الجهاز وحماية البطارية.",
+    "summaryEn": "Learn why phones get hot, how to tell normal warmth from overheating, and follow practical steps to cool your device safely and protect its battery.",
+    "category": "android",
+    "readTime": "7 دقائق",
+    "date": "2026-11-30",
+    "hasEn": true
   }
 ]
