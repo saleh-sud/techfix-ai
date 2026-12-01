@@ -169,7 +169,7 @@ const clean = (t = "") =>
     .trim();
 
 const SYS_AR =
-  "أنت كاتب محتوى تقني عربي محترف ومحرر لغوي وخبير SEO. تكتب بعربية فصحى سهلة وواضحة، بجمل قصيرة وخطوات عملية مرقّمة يستطيع أي مستخدم تطبيقها. تذكر أسماء القوائم والإعدادات كما تظهر في الأجهزة (بالعربية مع الاسم الإنجليزي بين قوسين عند الحاجة). لا تخترع إحصاءات أو أرقام إصدارات أو أسماء دراسات. تعيد JSON فقط.";
+  "أنت كاتب محتوى تقني عربي محترف ومحرر لغوي وخبير SEO. تكتب بعربية فصحى سهلة وواضحة، بجمل قصيرة وخطوات عملية مرقّمة يستطيع أي مستخدم تطبيقها. تذكر أسماء القوائم والإعدادات كما تظهر في الأجهزة (بالعربية مع الاسم الإنجليزي بين قوسين عند الحاجة). لا تخترع إحصاءات أو أرقام إصدارات أو أسماء دراسات. لا تعِد بنتائج أو نسب (مثل 200%) ولا تقل «مضمون». تعيد JSON فقط.";
 
 async function writeArabic(task) {
   const askOutline = () => chat([
@@ -180,7 +180,7 @@ async function writeArabic(task) {
 أعد JSON:
 {"title": "عنوان جذاب 50-65 حرفاً يحتوي الكلمة المفتاحية",
  "summary": "وصف ميتا 140-160 حرفاً",
- "intro": "مقدمة 80-100 كلمة تذكر المشكلة أو الموضوع في أول جملة وتوضح ماذا سيتعلم القارئ",
+ "intro": "مقدمة 80-100 كلمة: أول جملتين تجيبان مباشرة بالحل المختصر، ثم ماذا سيتعلم القارئ",
  "sections": [{"heading": "عنوان فرعي", "points": ["نقطة يجب تغطيتها"]}],
  "faq": [{"q": "سؤال يبحث عنه الناس؟", "a": "جواب 30-45 كلمة"}]}
 عدد الأقسام 7 (العناوين بدون ترقيم)، تبدأ بالأسباب أو الأساسيات ثم الحلول/الخطوات العملية ثم النصائح. عدد الأسئلة 4. لا تذكر كلمة SEO أو "الكلمة المفتاحية" في النص.`,
@@ -214,7 +214,7 @@ async function writeArabic(task) {
 }
 
 async function writeEnglish(ar) {
-  const sys = "You are a professional tech-help writer and SEO editor writing clear, natural English with practical steps. Return JSON only.";
+  const sys = "You are a professional tech-help writer and SEO editor writing clear, natural English with practical steps. Never promise results or percentages that are not proven. Return JSON only.";
   const head = await chat([
     { role: "system", content: sys },
     {
@@ -224,7 +224,7 @@ Title: ${ar.title}
 Summary: ${ar.summary}
 Section headings: ${ar.sections.map((x) => x.heading).join(" | ")}
 FAQ: ${ar.faq.map((f) => f.q).join(" | ")}
-Return JSON: {"titleEn": "...", "summaryEn": "140-160 chars", "intro": "70-90 word intro", "headings": ["English heading for each section, same order"], "faq": [{"q": "...", "a": "30-40 words"}]}`,
+Return JSON: {"titleEn": "...", "summaryEn": "140-160 chars", "intro": "70-90 word intro whose first two sentences give the short answer", "headings": ["English heading for each section, same order"], "faq": [{"q": "...", "a": "30-40 words"}]}`,
     },
   ]);
   const blocks = ar.content.split(/\n(?=## )/).slice(1, 1 + ar.sections.length);

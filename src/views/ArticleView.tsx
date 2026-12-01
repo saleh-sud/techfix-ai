@@ -129,18 +129,20 @@ export default function ArticleView() {
 
           <AdSpace type="native" />
 
-          <section className="mt-8 pt-6 border-t border-gray-100 dark:border-slate-800">
-            <h2 className="text-base font-black mb-3">{en ? "Trusted sources" : "مصادر خارجية موثوقة"}</h2>
-            <ul className="space-y-2 text-xs">
-              {sources.map((s) => (
-                <li key={s.url}>
-                  <a href={s.url} target="_blank" rel="noopener" className="inline-flex items-center gap-1 text-brand-blue hover:underline">
-                    <ExternalLink className="w-3.5 h-3.5" /> {en ? s.labelEn : s.label}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </section>
+          {sources.length > 0 && (
+            <section className="mt-8 pt-6 border-t border-gray-100 dark:border-slate-800">
+              <h2 className="text-base font-black mb-3">{en ? "Useful links" : "روابط مفيدة"}</h2>
+              <ul className="space-y-2 text-xs">
+                {sources.map((s) => (
+                  <li key={s.url}>
+                    <a href={s.url} target="_blank" rel="noopener" className="inline-flex items-center gap-1 text-brand-blue hover:underline">
+                      <ExternalLink className="w-3.5 h-3.5" /> {en ? s.labelEn : s.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
         </article>
 
         <aside className="lg:col-span-4 space-y-6 lg:sticky lg:top-24">

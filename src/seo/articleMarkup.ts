@@ -137,7 +137,7 @@ export function relatedArticles(all: ArticleMeta[], current: ArticleMeta, count 
   return [...others].sort((a, b) => score(b) - score(a) || b.date.localeCompare(a.date)).slice(0, count);
 }
 
-/** مصادر خارجية موثوقة حسب التصنيف (تظهر أسفل كل مقال). */
+/** روابط رسمية مفيدة حسب التصنيف (ليست مصادر لمقال بعينه، فلا تُسمّى كذلك). */
 const SOURCES: Record<string, { label: string; labelEn: string; url: string }[]> = {
   ai: [
     { label: "الذكاء الاصطناعي (ويكيبيديا)", labelEn: "Artificial intelligence (Wikipedia)", url: "https://en.wikipedia.org/wiki/Artificial_intelligence" },
@@ -176,11 +176,7 @@ const SOURCES: Record<string, { label: string; labelEn: string; url: string }[]>
     { label: "Tom's Hardware", labelEn: "Tom's Hardware", url: "https://www.tomshardware.com/" },
   ],
 };
-const GENERAL = [
-  { label: "ويكيبيديا التقنية", labelEn: "Wikipedia – Technology", url: "https://en.wikipedia.org/wiki/Technology" },
-  { label: "دعم Google", labelEn: "Google Help", url: "https://support.google.com/" },
-];
-export const sourcesFor = (category: string) => [...(SOURCES[category] || []), ...GENERAL].slice(0, 4);
+export const sourcesFor = (category: string) => SOURCES[category] || [];
 
 export function articleJsonLd(a: Article, siteUrl: string, siteName: string, image: string, lang: "ar" | "en" = "en") {
   const en = lang === "en";

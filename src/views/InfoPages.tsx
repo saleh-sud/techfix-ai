@@ -44,8 +44,8 @@ export function AboutView() {
       </ul>
       <H>كيف نكتب المحتوى؟</H>
       <p>
-        نستعين بأدوات الذكاء الاصطناعي في إعداد المسودات وتنظيمها، ونعتمد على المصادر الرسمية (مثل مراكز دعم Google وApple وMicrosoft) ونضع
-        روابطها أسفل المقالات. التقنية تتغير بسرعة، لذلك إذا لاحظت معلومة قديمة أو خطأ فراسلنا وسنصحّحه.
+        نستعين بأدوات الذكاء الاصطناعي في إعداد المسودات وتنظيمها، ونضع أسفل المقالات روابط مفيدة مثل مراكز
+        دعم Google وApple وMicrosoft. التقنية تتغير بسرعة، لذلك إذا لاحظت معلومة قديمة أو خطأ فراسلنا وسنصحّحه.
       </p>
       <H>تواصل معنا</H>
       <p>
@@ -194,8 +194,8 @@ function AboutEn() {
       </ul>
       <H>How do we write our content?</H>
       <p>
-        We use AI tools to draft and organise articles, rely on official sources (such as Google, Apple and Microsoft support centres) and link to them
-        below the articles. Technology changes quickly, so if you spot outdated information or a mistake, tell us and we will correct it.
+        We use AI tools to draft and organise articles, add useful links below the articles, such as Google, Apple and Microsoft
+        support centres. Technology changes quickly, so if you spot outdated information or a mistake, tell us and we will correct it.
       </p>
       <H>Contact us</H>
       <p>
