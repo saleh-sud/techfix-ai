@@ -119,7 +119,7 @@ const jsonLd = (r) => {
       url: urlOf(r.path),
       inLanguage: r.lang,
       potentialAction: { "@type": "SearchAction", target: `${SITE_URL}${r.lang === "ar" ? "/ar" : ""}/search?q={q}`, "query-input": "required name=q" },
-    }) + ld({ "@context": "https://schema.org", "@type": "Organization", name: NAME, url: `${SITE_URL}/`, logo: `${SITE_URL}/favicon.svg`, email: config.contactEmail, parentOrganization: { "@type": "Organization", name: "WASL", url: "https://wasl-jobs.com/" } });
+    }) + ld({ "@context": "https://schema.org", "@type": "Organization", name: NAME, url: `${SITE_URL}/`, logo: `${SITE_URL}/favicon.svg`, email: config.contactEmail, parentOrganization: { "@type": "Organization", name: "WASL", url: "https://wasl-jobs.com/", sameAs: ['https://www.youtube.com/@wasljobs', 'https://www.tiktok.com/@wasl.jobs', 'https://www.facebook.com/profile.php?id=61594226740827'] } });
   if (r.article) return articleJsonLd(r.article, SITE_URL, NAME, image, r.articleLang).map(ld).join("");
   if (r.listing) return ld({ "@context": "https://schema.org", "@type": "CollectionPage", name: r.title, url: urlOf(r.path) });
   return "";

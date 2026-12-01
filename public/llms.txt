@@ -1,0 +1,16 @@
+# TechFix AI
+
+> Step-by-step fixes for Android, Windows, iPhone, internet and security problems, in English and Arabic. Articles are drafted with AI tools.
+
+## Main pages
+- [All articles](https://techfix.wasl-jobs.com/posts): newest guides
+- [Categories](https://techfix.wasl-jobs.com/categories): by topic
+- [Arabic articles](https://techfix.wasl-jobs.com/ar/posts): المقالات بالعربية
+- [About](https://techfix.wasl-jobs.com/about): how content is written
+- [Sitemap](https://techfix.wasl-jobs.com/sitemap.xml): every page
+- [RSS](https://techfix.wasl-jobs.com/rss.xml): new articles
+
+## Other WASL sites
+- [WASL Jobs](https://wasl-jobs.com/): job vacancies in Arab countries and international markets
+- [WASL Career Tools](https://tools.wasl-jobs.com/): take-home pay calculators, cover letters, interview questions
+- [JobTools CV builder](https://cv.wasl-jobs.com/): free CV and job description tools
