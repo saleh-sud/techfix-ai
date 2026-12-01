@@ -229,5 +229,49 @@
     "readTime": "7 دقائق",
     "date": "2026-11-30",
     "hasEn": true
+  },
+  {
+    "slug": "windows-no-sound-fix",
+    "title": "حل مشكلة عدم وجود صوت في ويندوز 10 و11",
+    "titleEn": "No Sound on Windows 10 or 11: How to Fix It",
+    "summary": "خطوات مرتبة لإرجاع الصوت في ويندوز: جهاز الإخراج، مستوى الصوت، مستكشف الأعطال ثم تعريف الصوت.",
+    "summaryEn": "Get sound back on Windows with ordered checks: output device, volume mixer, troubleshooter, then the audio driver.",
+    "category": "windows",
+    "readTime": "4 دقائق",
+    "date": "2026-12-01",
+    "hasEn": true
+  },
+  {
+    "slug": "iphone-storage-full-fix",
+    "title": "امتلاء تخزين الآيفون: كيف تفرغ مساحة دون فقدان صورك",
+    "titleEn": "iPhone Storage Full: Free Up Space Without Losing Photos",
+    "summary": "اعرف ما يستهلك مساحة الآيفون ثم فرغها بأمان: إزالة التطبيقات غير المستخدمة والصور المكررة ومرفقات الرسائل.",
+    "summaryEn": "See what fills your iPhone, then free space safely: offload unused apps, clear large attachments and manage photos.",
+    "category": "iphone",
+    "readTime": "4 دقائق",
+    "date": "2026-12-01",
+    "hasEn": true
+  },
+  {
+    "slug": "bluetooth-not-connecting-fix",
+    "title": "البلوتوث لا يتصل في أندرويد: خطوات الإصلاح",
+    "titleEn": "Android Bluetooth Not Connecting: How to Fix It",
+    "summary": "أصلح اتصال البلوتوث: وضع الإقران، نسيان الجهاز وإعادة ربطه، ثم إعادة ضبط إعدادات الشبكة.",
+    "summaryEn": "Fix Bluetooth pairing: use pairing mode, forget and re-pair the device, then reset network settings.",
+    "category": "android",
+    "readTime": "4 دقائق",
+    "date": "2026-12-01",
+    "hasEn": true
+  },
+  {
+    "slug": "hotspot-not-working-fix",
+    "title": "نقطة الاتصال لا تعمل: حل مشكلة الهوت سبوت في أندرويد وآيفون",
+    "titleEn": "Mobile Hotspot Not Working: Fix It on Android and iPhone",
+    "summary": "إذا لم تظهر نقطة الاتصال أو اتصلت دون إنترنت: تحقق من البيانات والباقة وكلمة السر والتوافق.",
+    "summaryEn": "If your hotspot does not appear or connects without internet, check mobile data, your plan, the password and compatibility.",
+    "category": "internet",
+    "readTime": "4 دقائق",
+    "date": "2026-12-01",
+    "hasEn": true
   }
 ]
