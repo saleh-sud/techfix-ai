@@ -110,6 +110,17 @@ const template = fs.readFileSync(path.join(DIST, "index.html"), "utf8");
 const ld = (obj) => `<script type="application/ld+json">${JSON.stringify(obj).replace(/</g, "\\u003c")}</script>`;
 const image = SITE_URL + config.ogImage;
 
+/** صفحات القوائم والصفحات التعريفية: بيانات منظمة بسيطة من عنوان الصفحة ووصفها. */
+const PAGE_TYPES = [[/\/about$/, "AboutPage"], [/\/contact$/, "ContactPage"], [/\/(blog|categories)$/, "CollectionPage"]];
+const pageLd = (r, siteName) => ({
+  "@context": "https://schema.org",
+  "@type": PAGE_TYPES.find(([re]) => re.test(r.path))?.[1] || "WebPage",
+  name: r.title,
+  description: r.description,
+  url: urlOf(r.path),
+  inLanguage: r.lang,
+  isPartOf: { "@type": "WebSite", name: siteName, url: `${SITE_URL}/` },
+});
 const jsonLd = (r) => {
   if (r.path === "/" || r.path === "/ar")
     return ld({
@@ -122,7 +133,7 @@ const jsonLd = (r) => {
     }) + ld({ "@context": "https://schema.org", "@type": "Organization", name: NAME, url: `${SITE_URL}/`, logo: `${SITE_URL}/favicon.svg`, email: config.contactEmail, parentOrganization: { "@type": "Organization", name: "WASL", url: "https://wasl-jobs.com/", sameAs: ['https://www.youtube.com/@wasljobs', 'https://www.tiktok.com/@wasl.jobs', 'https://www.facebook.com/profile.php?id=61594226740827'] } });
   if (r.article) return articleJsonLd(r.article, SITE_URL, NAME, image, r.articleLang).map(ld).join("");
   if (r.listing) return ld({ "@context": "https://schema.org", "@type": "CollectionPage", name: r.title, url: urlOf(r.path) });
-  return "";
+  return r.path === "/404" ? "" : ld(pageLd(r, NAME));
 };
 
 // ---------- SSR: نفس مكوّنات React تُرسم لـ HTML كامل (يظهر فوراً ويقرأه جوجل بدون JavaScript) ----------
