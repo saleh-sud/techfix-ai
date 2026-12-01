@@ -6,7 +6,7 @@ import { staticPage } from "../seo/routes";
 import { useLang } from "../lib/lang";
 import { useSeo } from "../seo/useSeo";
 
-const UPDATED = "2026-11-22";
+const UPDATED = "2026-12-01";
 
 function Page({ path, heading, children }: { path: string; heading: string; children: ReactNode }) {
   const { lang, to } = useLang();
@@ -94,15 +94,9 @@ export function PrivacyView() {
       </p>
       <H>الإعلانات وأطراف ثالثة</H>
       <p>
-        يعرض الموقع إعلانات من شبكات خارجية مثل <strong>Google AdSense</strong> و<strong>HilltopAds</strong> و<strong>A-ADS</strong>. قد تستخدم هذه
+        يعرض الموقع إعلانات من شبكات خارجية مثل <strong>HilltopAds</strong> و<strong>A-ADS</strong>. قد تستخدم هذه
         الشبكات الكوكيز أو تقنيات مشابهة ومعرّفات الأجهزة لعرض إعلانات مناسبة وقياس النقرات ومنع الاحتيال، وفق سياسات الخصوصية الخاصة بها. لا
         نتحكم في هذه الكوكيز ولا نبيع بياناتك لأي طرف.
-      </p>
-      <H>إعلانات Google</H>
-      <p>
-        يستخدم موردون من أطراف ثالثة، ومنهم Google، ملفات كوكيز لعرض الإعلانات بناءً على زياراتك السابقة لهذا الموقع أو لمواقع أخرى، ويتيح ذلك
-        لـGoogle وشركائها عرض إعلانات لك وفق تلك الزيارات. يمكنك إيقاف الإعلانات المخصصة من <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">إعدادات إعلانات Google</a> أو
-        عبر <a href="https://www.aboutads.info" target="_blank" rel="noopener noreferrer">www.aboutads.info</a>.
       </p>
       <H>الروابط الخارجية</H>
       <p>تحتوي المقالات على روابط لمواقع خارجية. لسنا مسؤولين عن محتوى أو سياسات خصوصية تلك المواقع.</p>
@@ -241,16 +235,9 @@ function PrivacyEn() {
       </p>
       <H>Advertising and third parties</H>
       <p>
-        The site shows ads from external networks such as <strong>Google AdSense</strong>, <strong>HilltopAds</strong> and <strong>A-ADS</strong>.
+        The site shows ads from external networks such as <strong>HilltopAds</strong> and <strong>A-ADS</strong>.
         These networks may use cookies or similar technologies and device identifiers to show relevant ads, measure clicks and prevent fraud, under
         their own privacy policies. We do not control those cookies and we do not sell your data to anyone.
-      </p>
-      <H>Google advertising</H>
-      <p>
-        Third-party vendors, including Google, use cookies to serve ads based on your previous visits to this site or other sites, which enables Google
-        and its partners to show you ads based on those visits. You can opt out of personalised advertising in{" "}
-        <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">Google Ads Settings</a> or at{" "}
-        <a href="https://www.aboutads.info" target="_blank" rel="noopener noreferrer">www.aboutads.info</a>.
       </p>
       <H>External links</H>
       <p>Articles contain links to external sites. We are not responsible for their content or privacy policies.</p>
