@@ -3,9 +3,6 @@
 name: Daily articles
 
 on:
-  schedule:
-    - cron: "17 1 * * *"   # 04:17 بتوقيت دمشق/السعودية (GitHub يتأخر عادةً، ودقيقة غير مزدحمة تقلل التأخير)
-    - cron: "43 7 * * *"   # 10:43 بتوقيت دمشق/السعودية
   workflow_dispatch:
     inputs:
       count:

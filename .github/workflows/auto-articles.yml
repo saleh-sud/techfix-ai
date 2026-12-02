@@ -1,0 +1,104 @@
+# النشر التلقائي بدون موافقة: حتى مقالين باليوم، يكتبهما العامل (Pollinations.ai المجاني) وينشرهما مباشرة.
+# GitHub يؤخر المواعيد أو يتخطاها أحياناً، فنضع 8 مواعيد باليوم، وكل تشغيل يتوقف فوراً إذا نُشر مقالان اليوم (بتوقيت دمشق).
+# كان النظام السابق (articles.yml) يرسل المقال للموافقة بالإيميل؛ ما زال متاحاً لطلب مقال بموضوع محدد من صفحة «اطلب مقال».
+name: Auto articles
+
+on:
+  schedule:
+    - cron: "13 1,4,7,10,13,16,19,22 * * *"
+  workflow_dispatch:
+    inputs:
+      count:
+        description: "عدد المقالات (لا يتجاوز الحد اليومي)"
+        default: "1"
+  push:
+    # تعديل هذا الملف نفسه يشغله مرة واحدة (للتجربة)
+    paths: ['.github/workflows/auto-articles.yml']
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: articles
+  cancel-in-progress: false
+
+env:
+  DAILY_LIMIT: "2"
+
+jobs:
+  write-and-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 100
+
+      - name: Daily limit
+        id: cap
+        run: |
+          since="$(TZ=Asia/Damascus date +%F) 00:00 +0300"
+          n=$(git log --since="$since" --pretty=%s | grep -cE '^(Add article|Article:)' || true)
+          echo "published today: $n of $DAILY_LIMIT"
+          [ "$n" -lt "$DAILY_LIMIT" ] || echo "skip=true" >> "$GITHUB_OUTPUT"
+          echo "left=$((DAILY_LIMIT - n))" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-node@v5
+        if: steps.cap.outputs.skip != 'true'
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+        if: steps.cap.outputs.skip != 'true'
+
+      - name: Write article(s)
+        id: gen
+        if: steps.cap.outputs.skip != 'true'
+        timeout-minutes: 90
+        env:
+          WANTED: ${{ github.event.inputs.count || '1' }}
+          LEFT: ${{ steps.cap.outputs.left }}
+        run: |
+          count=$(( WANTED < LEFT ? WANTED : LEFT ))
+          node scripts/generate-article.mjs --count "$count"
+
+      - name: Build (the site must build before publishing)
+        if: steps.cap.outputs.skip != 'true'
+        run: npm run build
+
+      - name: Commit and push
+        id: push
+        if: steps.cap.outputs.skip != 'true'
+        run: |
+          git add src/data/articles.json src/content/articles scripts/article-topics.json
+          if git diff --cached --quiet; then
+            echo "No new article"; exit 0
+          fi
+          git config user.name "articles-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Add article(s): ${{ steps.gen.outputs.new_urls }}"
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin main && git push origin HEAD:main && echo "pushed=true" >> "$GITHUB_OUTPUT" && exit 0
+            sleep 10
+          done
+          exit 1
+
+      - name: Wait for Cloudflare Pages deploy
+        if: steps.push.outputs.pushed == 'true' && steps.gen.outputs.new_urls != ''
+        run: |
+          SITE=$(node -p "require('./site.config.json').siteUrl")
+          FIRST=$(echo "${{ steps.gen.outputs.new_urls }}" | cut -d' ' -f1)
+          for i in $(seq 1 40); do
+            code=$(curl -s -o /dev/null -w "%{http_code}" "$SITE$FIRST")
+            echo "try $i: $code"
+            [ "$code" = "200" ] && exit 0
+            sleep 30
+          done
+          echo "::warning::Page not live yet after 20 min"
+
+      - name: Ping IndexNow (Bing / Yandex)
+        if: steps.push.outputs.pushed == 'true' && steps.gen.outputs.new_urls != ''
+        run: npm run indexnow -- ${{ steps.gen.outputs.new_urls }} /posts /
