@@ -284,5 +284,16 @@
     "readTime": "7 دقائق",
     "date": "2026-11-30",
     "hasEn": true
+  },
+  {
+    "slug": "windows-microphone-not-working",
+    "title": "حل مشكلة الميكروفون لا يعمل في ويندوز: دليل عملي",
+    "titleEn": "How to Fix a Microphone That Isn’t Working in Windows: A Practical Guide",
+    "summary": "تعرّف على أسباب مشكلة الميكروفون في ويندوز، وجرّب خطوات عملية لفحص التوصيل والأذونات وإعدادات الصوت والتعريفات حتى تحدد سبب الخلل وتعالجه.",
+    "summaryEn": "Find out why your microphone is not working in Windows and follow practical steps to check connections, permissions, sound settings, and drivers.",
+    "category": "windows",
+    "readTime": "7 دقائق",
+    "date": "2026-12-02",
+    "hasEn": true
   }
 ]
