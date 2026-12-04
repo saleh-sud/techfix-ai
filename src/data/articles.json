@@ -306,5 +306,16 @@
     "readTime": "7 دقائق",
     "date": "2026-12-03",
     "hasEn": true
+  },
+  {
+    "slug": "android-no-sound-fix",
+    "title": "حل مشكلة اختفاء الصوت في هاتف أندرويد: خطوات عملية واضحة",
+    "titleEn": "How to Fix No Sound on an Android Phone: Practical Steps",
+    "summary": "تعرّف إلى أسباب اختفاء الصوت في هاتف أندرويد، واتبع خطوات عملية لفحص مستوى الصوت والبلوتوث والإعدادات والتطبيقات قبل اللجوء إلى الصيانة.",
+    "summaryEn": "Learn why sound may stop working on an Android phone and check volume, Bluetooth, settings, and apps with practical steps before seeking repairs.",
+    "category": "android",
+    "readTime": "7 دقائق",
+    "date": "2026-12-04",
+    "hasEn": true
   }
 ]
