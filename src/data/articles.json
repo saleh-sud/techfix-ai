@@ -317,5 +317,16 @@
     "readTime": "7 دقائق",
     "date": "2026-12-04",
     "hasEn": true
+  },
+  {
+    "slug": "android-notifications-not-showing",
+    "title": "حل مشكلة الإشعارات لا تظهر في أندرويد: خطوات عملية",
+    "titleEn": "How to Fix Android Notifications Not Showing: Practical Steps",
+    "summary": "تعرّف إلى أسباب اختفاء الإشعارات في أندرويد، وجرّب خطوات عملية لفحص الأذونات وإعدادات البطارية وعدم الإزعاج والتطبيقات.",
+    "summaryEn": "Find out why Android notifications disappear and follow practical steps to check app permissions, battery settings, Do Not Disturb, background activity, and connectivity.",
+    "category": "android",
+    "readTime": "7 دقائق",
+    "date": "2026-12-04",
+    "hasEn": true
   }
 ]
