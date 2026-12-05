@@ -339,5 +339,16 @@
     "readTime": "7 دقائق",
     "date": "2026-12-05",
     "hasEn": true
+  },
+  {
+    "slug": "windows-wifi-option-missing",
+    "title": "حل مشكلة اختفاء الواي فاي من ويندوز: خطوات عملية",
+    "titleEn": "How to Fix Wi-Fi Disappearing in Windows: Practical Steps",
+    "summary": "تعرّف على أسباب اختفاء الواي فاي من ويندوز، وجرّب خطوات عملية لفحص وضع الطيران ومحول الشبكة والتعريفات وإعدادات النظام لاستعادة الاتصال.",
+    "summaryEn": "Find out why Wi-Fi disappears in Windows and follow practical steps to check Airplane mode, the network adapter, drivers, and system settings.",
+    "category": "windows",
+    "readTime": "7 دقائق",
+    "date": "2026-12-05",
+    "hasEn": true
   }
 ]
