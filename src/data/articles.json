@@ -361,5 +361,16 @@
     "readTime": "7 دقائق",
     "date": "2026-12-06",
     "hasEn": true
+  },
+  {
+    "slug": "printer-offline-fix",
+    "title": "حل مشكلة الطابعة غير متصلة في ويندوز: خطوات عملية",
+    "titleEn": "How to Fix an Offline Printer in Windows: Practical Steps",
+    "summary": "تعرّف على أسباب ظهور الطابعة غير متصلة في ويندوز، واتبع خطوات واضحة لفحص الاتصال وإعداد الطابعة وإصلاح التعريف ومشكلات الطباعة الشائعة.",
+    "summaryEn": "Find out why a printer appears offline in Windows and follow practical steps to check connections, adjust settings, clear the queue, and fix driver or network issues.",
+    "category": "hardware",
+    "readTime": "7 دقائق",
+    "date": "2026-12-07",
+    "hasEn": true
   }
 ]
