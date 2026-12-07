@@ -372,5 +372,16 @@
     "readTime": "7 دقائق",
     "date": "2026-12-07",
     "hasEn": true
+  },
+  {
+    "slug": "android-apps-keep-crashing",
+    "title": "حل مشكلة توقف التطبيقات المفاجئ في أندرويد: دليل عملي",
+    "titleEn": "How to Fix Apps Crashing on Android: A Practical Guide",
+    "summary": "تعرف إلى أسباب توقف التطبيقات المفاجئ في أندرويد، واتبع خطوات عملية تبدأ بإعادة التشغيل وتحديث التطبيق، ثم معالجة التخزين والذاكرة والبيانات.",
+    "summaryEn": "Find out why Android apps crash and follow practical steps to fix the issue, from restarting and updating your phone to checking storage and app data.",
+    "category": "android",
+    "readTime": "7 دقائق",
+    "date": "2026-12-07",
+    "hasEn": true
   }
 ]
