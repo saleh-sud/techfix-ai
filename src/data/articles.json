@@ -416,5 +416,16 @@
     "readTime": "7 دقائق",
     "date": "2026-12-09",
     "hasEn": true
+  },
+  {
+    "slug": "laptop-not-turning-on-fix",
+    "title": "حل مشكلة اللابتوب لا يقلع ولا يعمل عند ضغط زر التشغيل",
+    "titleEn": "Laptop Won’t Turn On or Boot When You Press the Power Button",
+    "summary": "تعرف إلى أسباب مشكلة اللابتوب لا يقلع ولا يعمل عند ضغط زر التشغيل، واتبع خطوات فحص الشاحن والبطارية والشاشة، ثم جرّب الحلول الآمنة قبل طلب الصيانة.",
+    "summaryEn": "Find out why a laptop won’t turn on, check its charger, battery, and screen, and try safe troubleshooting steps before deciding whether to seek repair.",
+    "category": "hardware",
+    "readTime": "7 دقائق",
+    "date": "2026-12-09",
+    "hasEn": true
   }
 ]
