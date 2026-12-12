@@ -460,5 +460,16 @@
     "readTime": "7 دقائق",
     "date": "2026-12-11",
     "hasEn": true
+  },
+  {
+    "slug": "phone-not-charging-fix",
+    "title": "حل مشكلة الهاتف لا يشحن: خطوات عملية لتحديد السبب وإصلاحه",
+    "titleEn": "Phone Won’t Charge? Practical Steps to Find and Fix the Problem",
+    "summary": "تعرّف على أسباب توقف الهاتف عن الشحن، وكيف تفحص الشاحن والكابل ومنفذ الشحن، وتجرّب خطوات آمنة قبل طلب الصيانة أو استبدال الجهاز.",
+    "summaryEn": "Find out why your phone may have stopped charging, how to check the charger, cable, and port, and which safe steps to try before seeking repair.",
+    "category": "android",
+    "readTime": "7 دقائق",
+    "date": "2026-12-12",
+    "hasEn": true
   }
 ]
