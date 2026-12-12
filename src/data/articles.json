@@ -471,5 +471,16 @@
     "readTime": "7 دقائق",
     "date": "2026-12-12",
     "hasEn": true
+  },
+  {
+    "slug": "windows-11-update-error-fix",
+    "title": "حل مشكلة خطأ تحديث ويندوز 11: خطوات عملية لاستعادة التحديث",
+    "titleEn": "How to Fix Windows 11 Update Errors: Practical Steps to Get Updates Working Again",
+    "summary": "تعرف على أسباب تعطل تحديث ويندوز 11، وجرّب خطوات عملية لفحص الاتصال والمساحة، وتشغيل مستكشف الأخطاء، وإصلاح ملفات النظام بأمان.",
+    "summaryEn": "Learn why Windows 11 updates fail and try practical steps to check your connection and storage, run the troubleshooter, and safely repair system files.",
+    "category": "windows",
+    "readTime": "7 دقائق",
+    "date": "2026-12-12",
+    "hasEn": true
   }
 ]
