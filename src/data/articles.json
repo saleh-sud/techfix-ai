@@ -493,5 +493,16 @@
     "readTime": "7 دقائق",
     "date": "2026-12-13",
     "hasEn": true
+  },
+  {
+    "slug": "recover-unsaved-word-excel-file",
+    "title": "طريقة استرجاع ملف وورد أو إكسل لم يتم حفظه بسهولة",
+    "titleEn": "How to Recover an Unsaved Word or Excel File",
+    "summary": "تعرف على طريقة استرجاع ملف وورد أو إكسل لم يتم حفظه، باستخدام الاسترداد التلقائي والملفات المؤقتة وسجل الإصدارات، مع خطوات لحماية عملك.",
+    "summaryEn": "Learn how to recover unsaved Word and Excel files with AutoRecover, temporary files, and version history, plus settings and habits that help protect your work.",
+    "category": "tutorials",
+    "readTime": "7 دقائق",
+    "date": "2026-12-14",
+    "hasEn": true
   }
 ]
