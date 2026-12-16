@@ -162,11 +162,6 @@
       "category": "tutorials"
     },
     {
-      "slug": "telegram-login-problem",
-      "keyword": "حل مشكلة تسجيل الدخول في تليجرام",
-      "category": "software"
-    },
-    {
       "slug": "windows-11-bluetooth-not-working",
       "keyword": "حل مشكلة البلوتوث لا يعمل في ويندوز 11",
       "category": "windows"
@@ -210,6 +205,11 @@
       "slug": "best-free-ai-photo-editors",
       "keyword": "أفضل برامج الذكاء الاصطناعي لتعديل الصور مجاناً",
       "category": "ai"
+    },
+    {
+      "slug": "telegram-login-problem",
+      "keyword": "حل مشكلة تسجيل الدخول في تليجرام",
+      "category": "software"
     }
   ]
 }
