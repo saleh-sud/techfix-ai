@@ -167,11 +167,6 @@
       "category": "windows"
     },
     {
-      "slug": "youtube-error-400-fix",
-      "keyword": "حل مشكلة يوتيوب خطأ 400",
-      "category": "software"
-    },
-    {
       "slug": "laptop-screen-flickering-fix",
       "keyword": "حل مشكلة وميض شاشة اللابتوب",
       "category": "hardware"
@@ -209,6 +204,11 @@
     {
       "slug": "telegram-login-problem",
       "keyword": "حل مشكلة تسجيل الدخول في تليجرام",
+      "category": "software"
+    },
+    {
+      "slug": "youtube-error-400-fix",
+      "keyword": "حل مشكلة يوتيوب خطأ 400",
       "category": "software"
     }
   ]
