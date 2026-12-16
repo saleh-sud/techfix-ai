@@ -504,5 +504,16 @@
     "readTime": "7 دقائق",
     "date": "2026-12-14",
     "hasEn": true
+  },
+  {
+    "slug": "windows-11-bluetooth-not-working",
+    "title": "حل مشكلة البلوتوث لا يعمل في ويندوز 11 خطوة بخطوة سريعًا",
+    "titleEn": "Quick Step‑by‑Step Fix for Bluetooth Not Working in Windows 11",
+    "summary": "تعرف على خطوات إصلاح البلوتوث في ويندوز 11 بسرعة: فحص الخدمات، تحديث التعريفات، تعديل إعدادات الطاقة، واستخدام مستكشف الأخطاء لتجنب تكرار المشكلة.",
+    "summaryEn": "Learn how to get Bluetooth working again on Windows 11 fast: check services, update drivers, tweak power settings, and run the built‑in troubleshooter to stop recurring issues.",
+    "category": "windows",
+    "readTime": "7 دقائق",
+    "date": "2026-12-16",
+    "hasEn": true
   }
 ]
