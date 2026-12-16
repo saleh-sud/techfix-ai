@@ -162,11 +162,6 @@
       "category": "tutorials"
     },
     {
-      "slug": "best-free-ai-photo-editors",
-      "keyword": "أفضل برامج الذكاء الاصطناعي لتعديل الصور مجاناً",
-      "category": "ai"
-    },
-    {
       "slug": "telegram-login-problem",
       "keyword": "حل مشكلة تسجيل الدخول في تليجرام",
       "category": "software"
@@ -210,6 +205,11 @@
       "slug": "samsung-stuck-on-logo",
       "keyword": "حل مشكلة هاتف سامسونج معلق على الشعار",
       "category": "android"
+    },
+    {
+      "slug": "best-free-ai-photo-editors",
+      "keyword": "أفضل برامج الذكاء الاصطناعي لتعديل الصور مجاناً",
+      "category": "ai"
     }
   ]
 }
