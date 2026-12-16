@@ -18,6 +18,7 @@ on:
 
 permissions:
   contents: write
+  id-token: write
 
 concurrency:
   group: articles
@@ -30,6 +31,12 @@ jobs:
   write-and-publish:
     runs-on: ubuntu-latest
     timeout-minutes: 120
+    env:
+      # Free AI through the WASL article AI Worker (Cloudflare Workers AI); the run proves itself with its GitHub OIDC token.
+      LLM_ENDPOINT: https://wasl-article-ai.hadisaleh873.workers.dev/v1/chat/completions
+      LLM_MODELS: workers-ai
+      LLM_OIDC_AUDIENCE: wasl-article-ai
+      LLM_GAP_MS: "3000"
     steps:
       - uses: actions/checkout@v5
         with:
@@ -79,7 +86,8 @@ jobs:
           fi
           git config user.name "articles-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Add article(s): ${{ steps.gen.outputs.new_urls }}"
+          # Only a real article counts toward the daily limit; a topics-only change (failed topic skipped) gets another message.
+          if [ -n "${{ steps.gen.outputs.new_urls }}" ]; then git commit -m "Add article(s): ${{ steps.gen.outputs.new_urls }}"; else git commit -m "Topics: skip topic(s) that failed"; fi
           for i in 1 2 3; do
             git pull --rebase --autostash origin main && git push origin HEAD:main && echo "pushed=true" >> "$GITHUB_OUTPUT" && exit 0
             sleep 10

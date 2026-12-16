@@ -52,6 +52,18 @@ const similar = (a, b) => {
 };
 
 const GAP_MS = Number(process.env.LLM_GAP_MS || 47000);
+// Optional authenticated endpoint (LLM_OIDC_AUDIENCE): the WASL article AI Worker checks a GitHub Actions OIDC token, fetched fresh for each call.
+async function llmHeaders() {
+  const h = { "Content-Type": "application/json", Accept: "application/json" };
+  const aud = process.env.LLM_OIDC_AUDIENCE, u = process.env.ACTIONS_ID_TOKEN_REQUEST_URL, t = process.env.ACTIONS_ID_TOKEN_REQUEST_TOKEN;
+  if (aud && u && t) {
+    const r = await fetch(`${u}&audience=${encodeURIComponent(aud)}`, { headers: { Authorization: `bearer ${t}` } });
+    if (!r.ok) throw new Error(`OIDC token HTTP ${r.status}`);
+    h.Authorization = `Bearer ${(await r.json()).value}`;
+  }
+  return h;
+}
+
 let lastCall = 0;
 let limitHits = 0;
 async function chat(messages, maxTokens = 2500) {
@@ -68,7 +80,7 @@ async function chat(messages, maxTokens = 2500) {
         const res = await fetch(ENDPOINT, {
           method: "POST",
           signal: ctrl.signal,
-          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          headers: await llmHeaders(),
           body: JSON.stringify({ model, seed: Math.floor(Math.random() * 1e9),
             // في إعادة المحاولة يتغير الطلب قليلاً، وإلا تعيد الخدمة الرد المخزّن نفسه (المقطوع) كل مرة.
             messages: attempt > 1 || lastErr ? [...messages, { role: "user", content: `Reply with complete, valid and short JSON only (attempt ${attempt}, ${Date.now()}).` }] : messages,
