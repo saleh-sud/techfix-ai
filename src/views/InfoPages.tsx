@@ -94,7 +94,7 @@ export function PrivacyView() {
       </p>
       <H>الإعلانات وأطراف ثالثة</H>
       <p>
-        يعرض الموقع إعلانات من شبكات خارجية مثل <strong>HilltopAds</strong> و<strong>A-ADS</strong>. قد تستخدم هذه
+        يعرض الموقع إعلانات من شبكات خارجية مثل <strong>HilltopAds</strong>. قد تستخدم هذه
         الشبكات الكوكيز أو تقنيات مشابهة ومعرّفات الأجهزة لعرض إعلانات مناسبة وقياس النقرات ومنع الاحتيال، وفق سياسات الخصوصية الخاصة بها. لا
         نتحكم في هذه الكوكيز ولا نبيع بياناتك لأي طرف.
       </p>
@@ -235,7 +235,7 @@ function PrivacyEn() {
       </p>
       <H>Advertising and third parties</H>
       <p>
-        The site shows ads from external networks such as <strong>HilltopAds</strong> and <strong>A-ADS</strong>.
+        The site shows ads from external networks such as <strong>HilltopAds</strong>.
         These networks may use cookies or similar technologies and device identifiers to show relevant ads, measure clicks and prevent fraud, under
         their own privacy policies. We do not control those cookies and we do not sell your data to anyone.
       </p>

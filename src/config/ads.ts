@@ -49,12 +49,16 @@ export const ADS_CONFIG: Record<AdNetworkId, AdNetworkConfig> = {
       sidebar: hilltop("https://prizefamily.com/b.XMV/sbddG_l/0OYUWyce/Ue_mp9lu/ZQUPlzk/PTTEcf2dNpjekx4cM/ToMFtCNIzJY/2/OLTwgLxvNEww"),
       native: "",
     },
-    // Popunder / In-Page Push / Video Slider removed.
-    global: "",
+    // HilltopAds formats for techfix.wasl-jobs.com (site 933071), created 2026-12-16: Popunder 7738885, In-Page Push 7738893, Video Slider 7738917.
+    global: [
+      hilltop("//enchantingboss.com/cFDR9.6Ib/2A5rl/SrWxQP9aNxzlcbzZOoDWg/4YNmSy0o3/NDzWMv4TODD/gq5P"),
+      hilltop("//unfoldedtrade.com/bnXbVEsMd.GVlP0bYBWWcw/kevmS9XueZ/UOlRk-PyTVct3ZMHzBgD4/OaTwMkt/N-zTcJzkOWDdgT5gNUwr"),
+      hilltop("//unfoldedtrade.com/b.XYV/sPdjG-l/0/YrWwcZ/pe/mk9xu/ZdUhlOk/PDTDc/3xMxzsgG5RMiTLcytxNlzCc/z/O/DEkIycMmQk"),
+    ].join(""),
   },
   aads: {
     label: "A-ADS",
-    enabled: true,
+    enabled: false, // Stopped 2026-12-16 (owner's request). Codes kept below.
     slots: { top: AADS_DESKTOP, mobile: AADS_MOBILE, content: AADS_DESKTOP, sidebar: AADS_DESKTOP, native: "" },
     global: "",
   },
