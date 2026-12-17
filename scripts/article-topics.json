@@ -167,11 +167,6 @@
       "category": "windows"
     },
     {
-      "slug": "android-system-webview-problem",
-      "keyword": "حل مشكلة Android System WebView",
-      "category": "android"
-    },
-    {
       "slug": "windows-11-screenshot-screen-record",
       "keyword": "طريقة تصوير الشاشة وتسجيلها في ويندوز 11",
       "category": "windows"
@@ -210,6 +205,11 @@
       "slug": "laptop-screen-flickering-fix",
       "keyword": "حل مشكلة وميض شاشة اللابتوب",
       "category": "hardware"
+    },
+    {
+      "slug": "android-system-webview-problem",
+      "keyword": "حل مشكلة Android System WebView",
+      "category": "android"
     }
   ]
 }
