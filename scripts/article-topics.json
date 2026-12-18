@@ -177,11 +177,6 @@
       "category": "tutorials"
     },
     {
-      "slug": "check-if-phone-is-hacked",
-      "keyword": "كيف تعرف إذا كان هاتفك مخترقاً وكيف تحميه",
-      "category": "security"
-    },
-    {
       "slug": "samsung-stuck-on-logo",
       "keyword": "حل مشكلة هاتف سامسونج معلق على الشعار",
       "category": "android"
@@ -210,6 +205,11 @@
       "slug": "android-system-webview-problem",
       "keyword": "حل مشكلة Android System WebView",
       "category": "android"
+    },
+    {
+      "slug": "check-if-phone-is-hacked",
+      "keyword": "كيف تعرف إذا كان هاتفك مخترقاً وكيف تحميه",
+      "category": "security"
     }
   ]
 }
