@@ -177,11 +177,6 @@
       "category": "tutorials"
     },
     {
-      "slug": "samsung-stuck-on-logo",
-      "keyword": "حل مشكلة هاتف سامسونج معلق على الشعار",
-      "category": "android"
-    },
-    {
       "slug": "best-free-ai-photo-editors",
       "keyword": "أفضل برامج الذكاء الاصطناعي لتعديل الصور مجاناً",
       "category": "ai"
@@ -210,6 +205,11 @@
       "slug": "check-if-phone-is-hacked",
       "keyword": "كيف تعرف إذا كان هاتفك مخترقاً وكيف تحميه",
       "category": "security"
+    },
+    {
+      "slug": "samsung-stuck-on-logo",
+      "keyword": "حل مشكلة هاتف سامسونج معلق على الشعار",
+      "category": "android"
     }
   ]
 }
