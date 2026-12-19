@@ -548,5 +548,16 @@
     "readTime": "7 دقائق",
     "date": "2026-12-18",
     "hasEn": true
+  },
+  {
+    "slug": "telegram-login-problem",
+    "title": "حل مشكلة تسجيل الدخول في تليجرام خطوة بخطوة بسهولة",
+    "titleEn": "Step-by-Step Fix for Telegram Login Issues",
+    "summary": "اكتشف أسباب فشل تسجيل الدخول لتليجرام وتعرف على حلول سريعة تشمل فحص الاتصال، تحديث التطبيق، إعادة ضبط كلمة المرور، وإعادة تثبيت البرنامج لتعود لاستخدامه فوراً.",
+    "summaryEn": "Discover why Telegram login fails and apply fixes: verify internet or proxy settings, update the app, reset your password, unlink other devices, or reinstall the app.",
+    "category": "software",
+    "readTime": "6 دقائق",
+    "date": "2026-12-19",
+    "hasEn": true
   }
 ]
