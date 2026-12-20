@@ -192,11 +192,6 @@
       "category": "software"
     },
     {
-      "slug": "android-system-webview-problem",
-      "keyword": "حل مشكلة Android System WebView",
-      "category": "android"
-    },
-    {
       "slug": "check-if-phone-is-hacked",
       "keyword": "كيف تعرف إذا كان هاتفك مخترقاً وكيف تحميه",
       "category": "security"
@@ -310,6 +305,11 @@
       "slug": "laptop-screen-flickering-fix",
       "keyword": "حل مشكلة وميض شاشة اللابتوب",
       "category": "hardware"
+    },
+    {
+      "slug": "android-system-webview-problem",
+      "keyword": "حل مشكلة Android System WebView",
+      "category": "android"
     }
   ]
 }
