@@ -192,11 +192,6 @@
       "category": "software"
     },
     {
-      "slug": "laptop-screen-flickering-fix",
-      "keyword": "حل مشكلة وميض شاشة اللابتوب",
-      "category": "hardware"
-    },
-    {
       "slug": "android-system-webview-problem",
       "keyword": "حل مشكلة Android System WebView",
       "category": "android"
@@ -210,6 +205,111 @@
       "slug": "samsung-stuck-on-logo",
       "keyword": "حل مشكلة هاتف سامسونج معلق على الشعار",
       "category": "android"
+    },
+    {
+      "slug": "optimize-gaming-pc-rtx3060",
+      "keyword": "كيف تحسن أداء الألعاب على لابتوب RTX 3060 خطوة بخطوة",
+      "category": "gaming"
+    },
+    {
+      "slug": "wifi-6-setup-home",
+      "keyword": "كيفية إعداد شبكة Wi‑Fi 6 في المنزل للحصول على أقصى سرعة",
+      "category": "internet"
+    },
+    {
+      "slug": "ssd-vs-nvme-which-better",
+      "keyword": "ما الفرق بين SSD و NVMe وأيهما أسرع لأجهزة الكمبيوتر",
+      "category": "hardware"
+    },
+    {
+      "slug": "secure-social-media-accounts",
+      "keyword": "كيفية حماية حسابات التواصل الاجتماعي من الاختراق في 2024",
+      "category": "security"
+    },
+    {
+      "slug": "vpn-android-setup",
+      "keyword": "دليل إعداد VPN على هاتف أندرويد لحماية الخصوصية",
+      "category": "android"
+    },
+    {
+      "slug": "amd-vs-nvidia-gaming-cards",
+      "keyword": "مقارنة بين بطاقات الرسوميات AMD Radeon 7600 و Nvidia RTX 4060 للألعاب",
+      "category": "gaming"
+    },
+    {
+      "slug": "directx-12-error-fix",
+      "keyword": "كيفية إصلاح أخطاء DirectX 12 في ويندوز 11 لتشغيل الألعاب",
+      "category": "windows"
+    },
+    {
+      "slug": "reduce-latency-cloud-gaming",
+      "keyword": "طرق تقليل زمن الاستجابة للعب السحابي (Cloud Gaming) على الإنترنت",
+      "category": "internet"
+    },
+    {
+      "slug": "recover-broken-hdd-data",
+      "keyword": "كيفية استعادة البيانات من قرص صلب معطوب دون فقدان الملفات",
+      "category": "hardware"
+    },
+    {
+      "slug": "home-assistant-raspberry-pi",
+      "keyword": "إعداد Home Assistant على Raspberry Pi للتحكم المنزلي الذكي",
+      "category": "tech"
+    },
+    {
+      "slug": "wpa3-wifi-security",
+      "keyword": "كيفية تأمين شبكة الواي فاي باستخدام بروتوكول WPA3",
+      "category": "security"
+    },
+    {
+      "slug": "mechanical-keyboard-gaming",
+      "keyword": "اختيار أفضل لوحة مفاتيح ميكانيكية للألعاب في 2024",
+      "category": "hardware"
+    },
+    {
+      "slug": "cpu-overheating-gaming",
+      "keyword": "كيفية خفض حرارة المعالج أثناء جلسات اللعب لتجنب التوقف",
+      "category": "hardware"
+    },
+    {
+      "slug": "ai-music-generation-tools",
+      "keyword": "أفضل أدوات الذكاء الاصطناعي لتوليد الموسيقى مجاناً",
+      "category": "ai"
+    },
+    {
+      "slug": "chrome-privacy-settings",
+      "keyword": "كيفية ضبط إعدادات الخصوصية في متصفح Chrome لحماية البيانات",
+      "category": "security"
+    },
+    {
+      "slug": "xbox-live-connection-issues",
+      "keyword": "حل مشكلة عدم اتصال Xbox Live على جهاز Xbox Series X",
+      "category": "gaming"
+    },
+    {
+      "slug": "stadia-vs-geforce-now",
+      "keyword": "مقارنة شاملة بين Google Stadia و NVIDIA GeForce Now للألعاب السحابية",
+      "category": "gaming"
+    },
+    {
+      "slug": "msi-afterburner-gpu-monitor",
+      "keyword": "كيفية مراقبة حرارة بطاقة الرسوميات باستخدام برنامج MSI Afterburner",
+      "category": "tutorials"
+    },
+    {
+      "slug": "increase-fps-pubg-mobile",
+      "keyword": "طرق رفع معدل الإطارات في لعبة PUBG Mobile للعب بسلاسة",
+      "category": "gaming"
+    },
+    {
+      "slug": "recover-steam-account",
+      "keyword": "كيفية استعادة حساب Steam المفقود أو المقفل",
+      "category": "software"
+    },
+    {
+      "slug": "laptop-screen-flickering-fix",
+      "keyword": "حل مشكلة وميض شاشة اللابتوب",
+      "category": "hardware"
     }
   ]
 }
