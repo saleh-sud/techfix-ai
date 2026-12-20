@@ -581,5 +581,16 @@
     "readTime": "6 دقائق",
     "date": "2026-12-20",
     "hasEn": true
+  },
+  {
+    "slug": "samsung-stuck-on-logo",
+    "title": "كيف تحل مشكلة هاتف سامسونج معلق على شعار الإقلاع في دقائق",
+    "titleEn": "How to Fix a Samsung Phone Stuck on the Boot Logo in Minutes",
+    "summary": "تعرّف على الأسباب الشائعة لتعليق هاتف سامسونج على شاشة الشعار، واتبع خطوات بسيطة لإعادة تشغيله، سواءً عبر إعادة ضبط المصنع أو استعادة النظام، دون الحاجة لزيارة مركز صيانة.",
+    "summaryEn": "Learn why Samsung devices freeze on the boot logo and follow easy steps—hard reset, recovery mode, factory reset, or Smart Switch—to revive them without a service visit.",
+    "category": "android",
+    "readTime": "7 دقائق",
+    "date": "2026-12-20",
+    "hasEn": true
   }
 ]
