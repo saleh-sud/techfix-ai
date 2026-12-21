@@ -603,5 +603,16 @@
     "readTime": "7 دقائق",
     "date": "2026-12-21",
     "hasEn": true
+  },
+  {
+    "slug": "wifi-6-setup-home",
+    "title": "كيفية إعداد شبكة Wi‑Fi 6 في المنزل للحصول على أقصى سرعة",
+    "titleEn": "How to Set Up a Wi‑Fi 6 Home Network for Maximum Speed",
+    "summary": "دليلك الشامل لإعداد شبكة Wi‑Fi 6 في المنزل بأفضل إعدادات للحصول على أقصى سرعة، من اختيار جهاز التوجيه المناسب إلى ضبط القنوات وتفعيل التقنيات المتقدمة واختبار الأداء.",
+    "summaryEn": "Step‑by‑step guide to configuring a Wi‑Fi 6 home network for peak performance, covering router selection, channel settings, features, placement, firmware, security, and speed testing.",
+    "category": "internet",
+    "readTime": "7 دقائق",
+    "date": "2026-12-21",
+    "hasEn": true
   }
 ]
