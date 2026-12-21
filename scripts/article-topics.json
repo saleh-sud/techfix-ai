@@ -212,11 +212,6 @@
       "category": "internet"
     },
     {
-      "slug": "ssd-vs-nvme-which-better",
-      "keyword": "ما الفرق بين SSD و NVMe وأيهما أسرع لأجهزة الكمبيوتر",
-      "category": "hardware"
-    },
-    {
       "slug": "secure-social-media-accounts",
       "keyword": "كيفية حماية حسابات التواصل الاجتماعي من الاختراق في 2024",
       "category": "security"
@@ -310,6 +305,11 @@
       "slug": "android-system-webview-problem",
       "keyword": "حل مشكلة Android System WebView",
       "category": "android"
+    },
+    {
+      "slug": "ssd-vs-nvme-which-better",
+      "keyword": "ما الفرق بين SSD و NVMe وأيهما أسرع لأجهزة الكمبيوتر",
+      "category": "hardware"
     }
   ]
 }
