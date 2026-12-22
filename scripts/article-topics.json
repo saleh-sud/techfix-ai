@@ -212,11 +212,6 @@
       "category": "internet"
     },
     {
-      "slug": "vpn-android-setup",
-      "keyword": "دليل إعداد VPN على هاتف أندرويد لحماية الخصوصية",
-      "category": "android"
-    },
-    {
       "slug": "amd-vs-nvidia-gaming-cards",
       "keyword": "مقارنة بين بطاقات الرسوميات AMD Radeon 7600 و Nvidia RTX 4060 للألعاب",
       "category": "gaming"
@@ -310,6 +305,11 @@
       "slug": "secure-social-media-accounts",
       "keyword": "كيفية حماية حسابات التواصل الاجتماعي من الاختراق في 2024",
       "category": "security"
+    },
+    {
+      "slug": "vpn-android-setup",
+      "keyword": "دليل إعداد VPN على هاتف أندرويد لحماية الخصوصية",
+      "category": "android"
     }
   ]
 }
