@@ -217,11 +217,6 @@
       "category": "gaming"
     },
     {
-      "slug": "recover-broken-hdd-data",
-      "keyword": "كيفية استعادة البيانات من قرص صلب معطوب دون فقدان الملفات",
-      "category": "hardware"
-    },
-    {
       "slug": "home-assistant-raspberry-pi",
       "keyword": "إعداد Home Assistant على Raspberry Pi للتحكم المنزلي الذكي",
       "category": "tech"
@@ -310,6 +305,11 @@
       "slug": "reduce-latency-cloud-gaming",
       "keyword": "طرق تقليل زمن الاستجابة للعب السحابي (Cloud Gaming) على الإنترنت",
       "category": "internet"
+    },
+    {
+      "slug": "recover-broken-hdd-data",
+      "keyword": "كيفية استعادة البيانات من قرص صلب معطوب دون فقدان الملفات",
+      "category": "hardware"
     }
   ]
 }
