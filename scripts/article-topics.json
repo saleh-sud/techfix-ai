@@ -217,11 +217,6 @@
       "category": "gaming"
     },
     {
-      "slug": "reduce-latency-cloud-gaming",
-      "keyword": "طرق تقليل زمن الاستجابة للعب السحابي (Cloud Gaming) على الإنترنت",
-      "category": "internet"
-    },
-    {
       "slug": "recover-broken-hdd-data",
       "keyword": "كيفية استعادة البيانات من قرص صلب معطوب دون فقدان الملفات",
       "category": "hardware"
@@ -310,6 +305,11 @@
       "slug": "directx-12-error-fix",
       "keyword": "كيفية إصلاح أخطاء DirectX 12 في ويندوز 11 لتشغيل الألعاب",
       "category": "windows"
+    },
+    {
+      "slug": "reduce-latency-cloud-gaming",
+      "keyword": "طرق تقليل زمن الاستجابة للعب السحابي (Cloud Gaming) على الإنترنت",
+      "category": "internet"
     }
   ]
 }
