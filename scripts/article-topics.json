@@ -217,11 +217,6 @@
       "category": "gaming"
     },
     {
-      "slug": "directx-12-error-fix",
-      "keyword": "كيفية إصلاح أخطاء DirectX 12 في ويندوز 11 لتشغيل الألعاب",
-      "category": "windows"
-    },
-    {
       "slug": "reduce-latency-cloud-gaming",
       "keyword": "طرق تقليل زمن الاستجابة للعب السحابي (Cloud Gaming) على الإنترنت",
       "category": "internet"
@@ -310,6 +305,11 @@
       "slug": "vpn-android-setup",
       "keyword": "دليل إعداد VPN على هاتف أندرويد لحماية الخصوصية",
       "category": "android"
+    },
+    {
+      "slug": "directx-12-error-fix",
+      "keyword": "كيفية إصلاح أخطاء DirectX 12 في ويندوز 11 لتشغيل الألعاب",
+      "category": "windows"
     }
   ]
 }
