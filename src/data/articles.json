@@ -625,5 +625,16 @@
     "readTime": "7 دقائق",
     "date": "2026-12-22",
     "hasEn": true
+  },
+  {
+    "slug": "home-assistant-raspberry-pi",
+    "title": "إعداد Home Assistant على Raspberry Pi للتحكم الذكي بالمنزل",
+    "titleEn": "Setting Up Home Assistant on a Raspberry Pi for Smart Home Control",
+    "summary": "دليلك الكامل لتثبيت Home Assistant على Raspberry Pi وإعداده للتحكم المنزلي الذكي، من التحضير إلى الإضافات والنصائح لضمان استقرار النظام.",
+    "summaryEn": "A step‑by‑step guide to install Home Assistant on a Raspberry Pi, covering preparation, OS flashing, Hass.io installation, device integration, performance tweaks, security, and ongoing maintenance.",
+    "category": "tech",
+    "readTime": "6 دقائق",
+    "date": "2026-12-24",
+    "hasEn": true
   }
 ]
