@@ -636,5 +636,16 @@
     "readTime": "6 دقائق",
     "date": "2026-12-24",
     "hasEn": true
+  },
+  {
+    "slug": "wpa3-wifi-security",
+    "title": "كيفية تأمين شبكة الواي فاي بفعالية باستخدام بروتوكول WPA3",
+    "titleEn": "How to Secure Your Wi‑Fi Network Effectively Using WPA3",
+    "summary": "تعرف على خطوات تأمين شبكة الواي فاي الخاصة بك عبر تفعيل بروتوكول WPA3، مع شرح الإعدادات، المتطلبات، وحلول المشكلات الشائعة لضمان اتصال آمن.",
+    "summaryEn": "Step‑by‑step guide to securing your home Wi‑Fi by enabling WPA3: hardware needs, router setup, device configuration, verification, and troubleshooting for a robust connection.",
+    "category": "security",
+    "readTime": "7 دقائق",
+    "date": "2026-12-24",
+    "hasEn": true
   }
 ]
