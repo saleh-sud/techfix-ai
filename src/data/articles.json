@@ -658,5 +658,16 @@
     "readTime": "7 دقائق",
     "date": "2026-12-25",
     "hasEn": true
+  },
+  {
+    "slug": "cpu-overheating-gaming",
+    "title": "كيف تخفض حرارة المعالج أثناء اللعب وتمنع توقف اللعبة",
+    "titleEn": "How to Lower CPU Temperature While Gaming and Prevent Game Crashes",
+    "summary": "تعرف على طرق خفض حرارة المعالج خلال اللعب عبر ضبط إعدادات الطاقة، تحسين التبريد، صيانة المراوح، واستخدام برامج مراقبة لتجنب توقف اللعبة وضمان أداء ثابت.",
+    "summaryEn": "Discover how to keep your CPU cool while gaming by tweaking power settings, enhancing airflow, cleaning fans, reapplying thermal paste, and using monitoring tools for consistent performance.",
+    "category": "hardware",
+    "readTime": "7 دقائق",
+    "date": "2026-12-25",
+    "hasEn": true
   }
 ]
