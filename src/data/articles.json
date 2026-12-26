@@ -680,5 +680,16 @@
     "readTime": "6 دقائق",
     "date": "2026-12-26",
     "hasEn": true
+  },
+  {
+    "slug": "xbox-live-connection-issues",
+    "title": "حل مشكلة عدم اتصال Xbox Live على Xbox Series X خطوة بخطوة",
+    "titleEn": "Step-by-Step Fix for Xbox Live Connection Issues on Xbox Series X",
+    "summary": "تعرف على خطوات إصلاح عدم اتصال Xbox Live على Xbox Series X، من فحص الحالة، ضبط الشبكة، تحديث النظام، إلى تحسين إعدادات NAT و DNS لضمان تجربة لعب سلسة.",
+    "summaryEn": "Learn how to resolve Xbox Live connectivity problems on your Series X by checking service status, resetting network hardware, updating system software, and optimizing DNS and NAT settings for smoother gameplay.",
+    "category": "gaming",
+    "readTime": "7 دقائق",
+    "date": "2026-12-26",
+    "hasEn": true
   }
 ]
