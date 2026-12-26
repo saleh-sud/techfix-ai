@@ -237,11 +237,6 @@
       "category": "hardware"
     },
     {
-      "slug": "ai-music-generation-tools",
-      "keyword": "أفضل أدوات الذكاء الاصطناعي لتوليد الموسيقى مجاناً",
-      "category": "ai"
-    },
-    {
       "slug": "chrome-privacy-settings",
       "keyword": "كيفية ضبط إعدادات الخصوصية في متصفح Chrome لحماية البيانات",
       "category": "security"
@@ -310,6 +305,11 @@
       "slug": "recover-broken-hdd-data",
       "keyword": "كيفية استعادة البيانات من قرص صلب معطوب دون فقدان الملفات",
       "category": "hardware"
+    },
+    {
+      "slug": "ai-music-generation-tools",
+      "keyword": "أفضل أدوات الذكاء الاصطناعي لتوليد الموسيقى مجاناً",
+      "category": "ai"
     }
   ]
 }
