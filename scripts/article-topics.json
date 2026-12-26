@@ -247,11 +247,6 @@
       "category": "gaming"
     },
     {
-      "slug": "stadia-vs-geforce-now",
-      "keyword": "مقارنة شاملة بين Google Stadia و NVIDIA GeForce Now للألعاب السحابية",
-      "category": "gaming"
-    },
-    {
       "slug": "msi-afterburner-gpu-monitor",
       "keyword": "كيفية مراقبة حرارة بطاقة الرسوميات باستخدام برنامج MSI Afterburner",
       "category": "tutorials"
@@ -310,6 +305,11 @@
       "slug": "ai-music-generation-tools",
       "keyword": "أفضل أدوات الذكاء الاصطناعي لتوليد الموسيقى مجاناً",
       "category": "ai"
+    },
+    {
+      "slug": "stadia-vs-geforce-now",
+      "keyword": "مقارنة شاملة بين Google Stadia و NVIDIA GeForce Now للألعاب السحابية",
+      "category": "gaming"
     }
   ]
 }
