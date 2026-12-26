@@ -669,5 +669,16 @@
     "readTime": "7 دقائق",
     "date": "2026-12-25",
     "hasEn": true
+  },
+  {
+    "slug": "chrome-privacy-settings",
+    "title": "كيفية ضبط إعدادات الخصوصية في Chrome لحماية بياناتك الشخصية",
+    "titleEn": "How to Configure Chrome Privacy Settings to Safeguard Your Personal Data",
+    "summary": "دليل خطوة بخطوة لضبط إعدادات الخصوصية في متصفح Chrome، يوضح كيفية التحكم في ملفات تعريف الارتباط، أذونات المواقع، إيقاف تتبع الإعلانات وتفعيل وضع التصفح الخفي لتأمين بياناتك على الإنترنت.",
+    "summaryEn": "Step‑by‑step guide to tightening Chrome’s privacy: manage cookies, control site permissions, disable ad personalization, and use Incognito mode to keep your online data secure.",
+    "category": "security",
+    "readTime": "6 دقائق",
+    "date": "2026-12-26",
+    "hasEn": true
   }
 ]
