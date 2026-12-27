@@ -691,5 +691,16 @@
     "readTime": "7 دقائق",
     "date": "2026-12-26",
     "hasEn": true
+  },
+  {
+    "slug": "msi-afterburner-gpu-monitor",
+    "title": "مراقبة حرارة بطاقة الرسوميات عبر برنامج MSI Afterburner",
+    "titleEn": "Monitoring GPU Temperature with MSI Afterburner",
+    "summary": "تعلم خطوة بخطوة كيفية مراقبة حرارة بطاقة الرسوميات باستخدام MSI Afterburner، من الإعدادات الأساسية إلى عرض المخطط الزمني وتسجيل البيانات لتحليل الأداء وتحسين استقرار النظام.",
+    "summaryEn": "Learn to monitor your GPU temperature with MSI Afterburner, covering setup, graphs, and data logging for performance analysis and system stability.",
+    "category": "tutorials",
+    "readTime": "7 دقائق",
+    "date": "2026-12-27",
+    "hasEn": true
   }
 ]
