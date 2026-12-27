@@ -257,11 +257,6 @@
       "category": "gaming"
     },
     {
-      "slug": "recover-steam-account",
-      "keyword": "كيفية استعادة حساب Steam المفقود أو المقفل",
-      "category": "software"
-    },
-    {
       "slug": "laptop-screen-flickering-fix",
       "keyword": "حل مشكلة وميض شاشة اللابتوب",
       "category": "hardware"
@@ -310,6 +305,11 @@
       "slug": "stadia-vs-geforce-now",
       "keyword": "مقارنة شاملة بين Google Stadia و NVIDIA GeForce Now للألعاب السحابية",
       "category": "gaming"
+    },
+    {
+      "slug": "recover-steam-account",
+      "keyword": "كيفية استعادة حساب Steam المفقود أو المقفل",
+      "category": "software"
     }
   ]
 }
