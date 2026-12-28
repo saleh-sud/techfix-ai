@@ -724,5 +724,16 @@
     "readTime": "7 دقائق",
     "date": "2026-12-28",
     "hasEn": true
+  },
+  {
+    "slug": "android-system-webview-problem",
+    "title": "حل مشكلة Android System WebView في خطوات بسيطة وسريعة",
+    "titleEn": "Fix Android System WebView Issues in Simple, Quick Steps",
+    "summary": "تعرف على أسباب تعطل Android System WebView وكيفية إصلاحه عبر تحديث التطبيق، مسح البيانات، إعادة التثبيت، وضبط إعدادات النظام في دقائق قليلة.",
+    "summaryEn": "Discover why Android System WebView can fail and fix it fast by updating the app, clearing cache and data, reinstalling manually, and tweaking developer settings.",
+    "category": "android",
+    "readTime": "7 دقائق",
+    "date": "2026-12-28",
+    "hasEn": true
   }
 ]
