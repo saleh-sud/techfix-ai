@@ -713,5 +713,16 @@
     "readTime": "6 دقائق",
     "date": "2026-12-27",
     "hasEn": true
+  },
+  {
+    "slug": "laptop-screen-flickering-fix",
+    "title": "حل مشكلة وميض شاشة اللابتوب: خطوات سريعة وفعّالة",
+    "titleEn": "Fix Laptop Screen Flickering: Quick and Effective Steps",
+    "summary": "تعرف على أسباب وميض شاشة اللابتوب وكيفية إصلاحها بخطوات بسيطة، من تعديل إعدادات الطاقة إلى تحديث التعريفات وفحص العتاد لضمان استقرار الشاشة.",
+    "summaryEn": "Learn why laptop screens flicker and how to fix it fast—adjust power options, update graphics drivers and BIOS, test memory and drive, and apply preventive tips for lasting stability.",
+    "category": "hardware",
+    "readTime": "7 دقائق",
+    "date": "2026-12-28",
+    "hasEn": true
   }
 ]
