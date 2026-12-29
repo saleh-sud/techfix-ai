@@ -735,5 +735,16 @@
     "readTime": "7 دقائق",
     "date": "2026-12-28",
     "hasEn": true
+  },
+  {
+    "slug": "ssd-vs-nvme-which-better",
+    "title": "SSD vs NVMe: أيهما أسرع لأجهزة الكمبيوتر؟ اكتشف الفرق الآن",
+    "titleEn": "SSD vs NVMe: Which Is Faster for PCs? Discover the Difference Now",
+    "summary": "تعرف على الفرق بين SSD و NVMe، أيهما يقدم سرعات أعلى، وكيف تختار الأنسب لجهازك. دليل شامل يشرح الأداء، التوافق، والتركيب خطوة بخطوة.",
+    "summaryEn": "Learn the key differences between SSD and NVMe drives, which offers higher speeds, how to choose the right one for your PC, and step‑by‑step installation tips.",
+    "category": "hardware",
+    "readTime": "7 دقائق",
+    "date": "2026-12-29",
+    "hasEn": true
   }
 ]
