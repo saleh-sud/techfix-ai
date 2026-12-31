@@ -282,11 +282,6 @@
       "category": "hardware"
     },
     {
-      "slug": "ai-music-generation-tools",
-      "keyword": "أفضل أدوات الذكاء الاصطناعي لتوليد الموسيقى مجاناً",
-      "category": "ai"
-    },
-    {
       "slug": "stadia-vs-geforce-now",
       "keyword": "مقارنة شاملة بين Google Stadia و NVIDIA GeForce Now للألعاب السحابية",
       "category": "gaming"
@@ -310,6 +305,11 @@
       "slug": "reduce-latency-cloud-gaming",
       "keyword": "طرق تقليل زمن الاستجابة للعب السحابي (Cloud Gaming) على الإنترنت",
       "category": "internet"
+    },
+    {
+      "slug": "ai-music-generation-tools",
+      "keyword": "أفضل أدوات الذكاء الاصطناعي لتوليد الموسيقى مجاناً",
+      "category": "ai"
     }
   ]
 }
