@@ -757,5 +757,16 @@
     "readTime": "7 دقائق",
     "date": "2026-12-29",
     "hasEn": true
+  },
+  {
+    "slug": "recover-broken-hdd-data",
+    "title": "كيفية استعادة البيانات من قرص صلب معطوب دون فقدان أي ملف",
+    "titleEn": "How to Recover Data from a Failed Hard Drive Without Losing Any Files",
+    "summary": "دليل شامل خطوة بخطوة لاستعادة البيانات من قرص صلب معطوب دون فقدان أي ملف؛ تقييم الضرر، إنشاء نسخة احتياطية، تشغيل برامج استعادة متقدمة ونصائح لتفادي الفقدان مستقبلاً.",
+    "summaryEn": "Guide to recover data from a hard drive without losing files: assess damage, image the drive, run recovery software, and follow tips to avoid future loss.",
+    "category": "hardware",
+    "readTime": "7 دقائق",
+    "date": "2026-12-31",
+    "hasEn": true
   }
 ]
