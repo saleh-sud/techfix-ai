@@ -292,11 +292,6 @@
       "category": "software"
     },
     {
-      "slug": "vpn-android-setup",
-      "keyword": "دليل إعداد VPN على هاتف أندرويد لحماية الخصوصية",
-      "category": "android"
-    },
-    {
       "slug": "directx-12-error-fix",
       "keyword": "كيفية إصلاح أخطاء DirectX 12 في ويندوز 11 لتشغيل الألعاب",
       "category": "windows"
@@ -310,6 +305,11 @@
       "slug": "ai-music-generation-tools",
       "keyword": "أفضل أدوات الذكاء الاصطناعي لتوليد الموسيقى مجاناً",
       "category": "ai"
+    },
+    {
+      "slug": "vpn-android-setup",
+      "keyword": "دليل إعداد VPN على هاتف أندرويد لحماية الخصوصية",
+      "category": "android"
     }
   ]
 }
