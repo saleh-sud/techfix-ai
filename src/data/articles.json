@@ -779,5 +779,16 @@
     "readTime": "7 دقائق",
     "date": "2026-12-31",
     "hasEn": true
+  },
+  {
+    "slug": "recover-steam-account",
+    "title": "كيفية استعادة حساب Steam المفقود أو المقفل خطوة بخطوة",
+    "titleEn": "How to Recover a Lost or Locked Steam Account – Step by Step",
+    "summary": "دليل شامل يوضح أسباب فقدان أو قفل حساب Steam وطرق استعادته عبر دعم Steam، البريد الإلكتروني، وتحقق Steam Guard، مع نصائح لتجنب حدوث ذلك مرة أخرى.",
+    "summaryEn": "Learn why Steam accounts are lost or locked and follow steps—email check, password reset, Steam Guard recovery, and contacting Support—to regain access safely.",
+    "category": "software",
+    "readTime": "7 دقائق",
+    "date": "2027-01-01",
+    "hasEn": true
   }
 ]
