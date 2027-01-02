@@ -790,5 +790,16 @@
     "readTime": "7 دقائق",
     "date": "2027-01-01",
     "hasEn": true
+  },
+  {
+    "slug": "reduce-latency-cloud-gaming",
+    "title": "7 طرق فعّالة لتقليل زمن الاستجابة للعب السحابي على الإنترنت",
+    "titleEn": "7 Effective Ways to Reduce Cloud Gaming Latency Online",
+    "summary": "اكتشف أهم العوامل التي تؤخر زمن الاستجابة في اللعب السحابي وتعرف على خطوات عملية لتقليلها، من تحسين الاتصال إلى ضبط إعدادات اللعبة للحصول على تجربة سلسة.",
+    "summaryEn": "Discover key causes of cloud‑gaming lag and get practical steps—from improving your internet to tweaking settings—to enjoy smoother, lower‑latency play.",
+    "category": "internet",
+    "readTime": "7 دقائق",
+    "date": "2027-01-02",
+    "hasEn": true
   }
 ]

@@ -310,6 +310,106 @@
       "slug": "directx-12-error-fix",
       "keyword": "كيفية إصلاح أخطاء DirectX 12 في ويندوز 11 لتشغيل الألعاب",
       "category": "windows"
+    },
+    {
+      "slug": "activate-ai-video-ios",
+      "keyword": "كيف تُفعّل ميزّة الذكاء الاصطناعي لإنشاء فيديوهات قصيرة في iOS",
+      "category": "ai"
+    },
+    {
+      "slug": "whatsapp-notifications-iphone",
+      "keyword": "حل مشكلة عدم ظهور إشعارات واتساب على آيفون 14",
+      "category": "iphone"
+    },
+    {
+      "slug": "rtx4090-vs-radeon7900x",
+      "keyword": "مقارنة بطاقات RTX 4090 و AMD Radeon 7900 XTX للألعاب بدقة 4K",
+      "category": "gaming"
+    },
+    {
+      "slug": "setup-vpn-iphone",
+      "keyword": "خطوات إعداد VPN على آيفون لحماية الخصوصية أثناء التصفح",
+      "category": "security"
+    },
+    {
+      "slug": "reduce-gaming-ping-dns",
+      "keyword": "كيفية تقليل تأخير الألعاب على الإنترنت (Ping) عبر تعديل DNS",
+      "category": "internet"
+    },
+    {
+      "slug": "ai-image-generation-wordpress",
+      "keyword": "دليل استخدام أدوات الذكاء الاصطناعي لتوليد صور توضيحية للمقالات في WordPress",
+      "category": "ai"
+    },
+    {
+      "slug": "recover-signal-messages",
+      "keyword": "كيفية استعادة محادثات Signal المحذوفة على أندرويد وآيفون",
+      "category": "security"
+    },
+    {
+      "slug": "wifi-6e-explained",
+      "keyword": "شرح تفصيلي لتقنية Wi‑Fi 6E ومتى يجب ترقيتها في المنزل",
+      "category": "internet"
+    },
+    {
+      "slug": "fortnite-crash-windows11",
+      "keyword": "حل مشكلة توقف لعبة Fortnite المفاجئ على ويندوز 11",
+      "category": "gaming"
+    },
+    {
+      "slug": "reverso-vs-deepl",
+      "keyword": "مقارنة Reverso و DeepL للترجمة الذكية واستخدامهما في الدراسة",
+      "category": "ai"
+    },
+    {
+      "slug": "disable-location-tracking-iphone",
+      "keyword": "كيفية منع تتبع المواقع الجغرافية في تطبيقات آيفون بدون جيلبريك",
+      "category": "security"
+    },
+    {
+      "slug": "install-wsl2-windows10",
+      "keyword": "خطوات تثبيت لينكس على حاسوب ويندوز 10 باستخدام WSL 2",
+      "category": "windows"
+    },
+    {
+      "slug": "google-account-security-guide",
+      "keyword": "دليل تقوية أمان حسابات جوجل عبر مدير كلمات المرور والتحقق بخطوتين",
+      "category": "security"
+    },
+    {
+      "slug": "optimize-iphone13-games",
+      "keyword": "تحسين أداء الألعاب على آيفون 13 Pro Max بإعدادات الرسومات",
+      "category": "iphone"
+    },
+    {
+      "slug": "ray-tracing-explained",
+      "keyword": "شرح تقنية تتبع الأشعة (Ray Tracing) وكيفية تفعيلها في ألعاب الـ PC",
+      "category": "tech"
+    },
+    {
+      "slug": "android-auto-update-issue",
+      "keyword": "حل مشكلة عدم تحميل ملفات التحديث في Android Auto",
+      "category": "android"
+    },
+    {
+      "slug": "todoist-vs-notion-vs-microsoft-to-do",
+      "keyword": "مقارنة تطبيقات تنظيم المهام: Todoist vs Notion vs Microsoft To Do 2024",
+      "category": "software"
+    },
+    {
+      "slug": "setup-mesh-wifi",
+      "keyword": "دليل إعداد شبكة Mesh Wi‑Fi لتغطية منزل كبير دون فقدان السرعة",
+      "category": "internet"
+    },
+    {
+      "slug": "delete-apple-id",
+      "keyword": "كيفية حذف حساب Apple ID نهائيًا وتأمين البيانات الشخصية",
+      "category": "security"
+    },
+    {
+      "slug": "secure-enclave-explained",
+      "keyword": "شرح آلية عمل Secure Enclave في آيفون وتأثيره على حماية البيانات",
+      "category": "tech"
     }
   ]
 }
